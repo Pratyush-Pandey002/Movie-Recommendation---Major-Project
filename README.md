@@ -1,1 +1,2 @@
-# Movie-Recommendation---Major-Project
+# Major-Project
+Major Project
